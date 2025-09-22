@@ -129,3 +129,161 @@ If you tell me:
 * Whether you’ll **ever add a modem/ONT or another device**,
 
 …I’ll recalc panel/battery sizes precisely, give **exact fuse sizes**, **wire gauges** by run length, and a **step-by-step placement plan** for your space.
+--------------------------------
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><p>Perfect 👍 thanks for the detail. Since you’re in <strong>ZIP 29045 (Elgin, SC)</strong>, I can size both the DIY and plug-and-play options <strong>just for the Ring Alarm Pro</strong> (AC only, ~15 W continuous).</p>
+<hr>
+<h1>🌞 Local Solar Conditions (Elgin, SC)</h1>
+<ul>
+<li>
+<p><strong>Average sun hours:</strong> ~4.5–5.0 peak sun-hours/day (summer higher, winter ~3.5–4.0).</p>
+</li>
+<li>
+<p>We’ll size for ~4 sun hours (winter conservative).</p>
+</li>
+</ul>
+<hr>
+<h1>⚡ Load Calculation – Ring Alarm Pro</h1>
+<ul>
+<li>
+<p>Continuous power draw: ~15 W</p>
+</li>
+<li>
+<p>Daily use: <strong>15 W × 24 h = 360 Wh/day</strong></p>
+</li>
+<li>
+<p>Add ~15% for inverter + system losses: <strong>~420 Wh/day</strong></p>
+</li>
+</ul>
+<hr>
+<h1>🔧 DIY Build (Panels + MPPT + LiFePO₄ + Inverter)</h1>
+<h3>Battery</h3>
+<ul>
+<li>
+<p>Needed daily: ~420 Wh</p>
+</li>
+<li>
+<p><strong>12 V 50 Ah LiFePO₄ (640 Wh usable)</strong> → ~1.5 days runtime</p>
+</li>
+<li>
+<p><strong>12 V 100 Ah LiFePO₄ (1280 Wh usable)</strong> → ~3 days runtime</p>
+</li>
+</ul>
+<p>👉 Best pick: <strong>12 V 100 Ah LiFePO₄</strong> (gives margin + longevity)</p>
+<h3>Solar Panel</h3>
+<ul>
+<li>
+<p>Required harvest: ~420 Wh/day</p>
+</li>
+<li>
+<p>At 4 h sun &amp; 75% efficiency: 420 ÷ (4 × 0.75) ≈ <strong>140 W</strong></p>
+</li>
+<li>
+<p>With margin for cloudy days: <strong>200–250 W panel</strong> recommended</p>
+</li>
+</ul>
+<h3>MPPT Charge Controller</h3>
+<ul>
+<li>
+<p><strong>100 V / 20 A MPPT</strong> (sufficient for up to ~260 W @ 12 V)</p>
+</li>
+<li>
+<p>If using a 300 W panel, step up to <strong>100/30 MPPT</strong></p>
+</li>
+</ul>
+<h3>Inverter</h3>
+<ul>
+<li>
+<p><strong>150–300 W pure sine wave</strong>, idle draw &lt;3 W</p>
+</li>
+<li>
+<p>Example: Victron Phoenix 250 W, AIMS 300 W micro, or similar</p>
+</li>
+</ul>
+<h3>Wiring &amp; Protection</h3>
+<ul>
+<li>
+<p>PV → MPPT: 10–12 AWG PV wire + MC4 fuse/disconnect</p>
+</li>
+<li>
+<p>Battery → MPPT: 8 AWG, <strong>40 A fuse</strong> near battery</p>
+</li>
+<li>
+<p>Battery → inverter: 6–8 AWG, <strong>60 A fuse</strong> near battery</p>
+</li>
+<li>
+<p>Grounding: bond panel frame + MPPT chassis to earth rod</p>
+</li>
+</ul>
+<h3>Runtime (no sun)</h3>
+<ul>
+<li>
+<p>50 Ah LiFePO₄: ~36 hours</p>
+</li>
+<li>
+<p>100 Ah LiFePO₄: ~72 hours (~3 days)</p>
+</li>
+</ul>
+<hr>
+<h1>🔋 Plug-and-Play Solar Power Station</h1>
+<h3>Power Station Options</h3>
+<ul>
+<li>
+<p><strong>EcoFlow River 2 Max (512 Wh LiFePO₄):</strong> ~29 h runtime</p>
+</li>
+<li>
+<p><strong>EcoFlow River 2 Pro (768 Wh):</strong> ~44 h runtime (~2 days)</p>
+</li>
+<li>
+<p><strong>EcoFlow Delta 2 (1024 Wh, LiFePO₄):</strong> ~58 h runtime (~2.4 days)</p>
+</li>
+<li>
+<p><strong>Bluetti EB55 (537 Wh):</strong> ~30 h runtime</p>
+</li>
+</ul>
+<p>👉 Best value: <strong>EcoFlow Delta 2</strong> (1 kWh LiFePO₄ + UPS function)</p>
+<h3>Solar Input</h3>
+<ul>
+<li>
+<p>To cover ~420 Wh/day in SC → need <strong>160–200 W panel</strong> minimum</p>
+</li>
+<li>
+<p>For winter/cloud margin → <strong>200–300 W panel</strong> recommended</p>
+</li>
+</ul>
+<h3>Setup</h3>
+<ol>
+<li>
+<p>Place power station indoors, plug Ring into its AC outlet.</p>
+</li>
+<li>
+<p>Connect solar panel outdoors (200–300 W rigid or folding).</p>
+</li>
+<li>
+<p>Enable UPS/passthrough: Ring runs from wall AC, battery stays topped up; if power goes out, it switches instantly to battery.</p>
+</li>
+</ol>
+<hr>
+<h1>✅ Comparison</h1>
+
+Option | Pros | Cons
+-- | -- | --
+DIY Build (12 V LiFePO₄ + MPPT + inverter) | Scalable, lowest long-term cost, can expand to run other gear | More wiring, fuses, setup effort
+Plug-and-Play (EcoFlow/Renogy/Bluetti) | Fast install, safe BMS, UPS built-in, portable | Higher $/Wh, less customizable, shorter cycle life if used heavily
+
+
+<hr>
+<p>⚡ <strong>Bottom line for you:</strong></p>
+<ul>
+<li>
+<p>If you just want Ring Alarm Pro always on, with simplicity → <strong>EcoFlow Delta 2 + 200 W panel</strong> will give ~2 days backup and daily solar recharge.</p>
+</li>
+<li>
+<p>If you want a DIY fixed system that can be expanded later (add modem, camera NVR, lights, etc.) → build with <strong>100 Ah LiFePO₄, 200–300 W panel, 100/20–30 MPPT, 250 W pure-sine inverter</strong>.</p>
+</li>
+</ul>
+<hr>
+<p>Do you want me to draw a <strong>wiring diagram</strong> (one for DIY, one for power station hookup) so you can see exactly how it all connects?</p></body></html><!--EndFragment-->
+</body>
+</html>
